@@ -1,4 +1,4 @@
-# Consideraciones del examen
+# Consideraciones del exame
 
 * 0.2 puntos cada pregunta correcta (4 puntos en total sobre las 20 que se seleccionarán).
 * No penalizan las respuestas incorrectas.
