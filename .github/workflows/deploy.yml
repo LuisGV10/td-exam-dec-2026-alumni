@@ -40,11 +40,11 @@ jobs:
 
     - name: Deploy to GKE
       run: |
-        kubectl apply -f api-gw-configmap.yml
-        kubectl apply -f redis-secret.yml
-        kubectl apply -f redis-statefulset.yml
-        kubectl apply -f redis-hl-svc.yml
-        kubectl apply -f api-gw-deployment.yml
-        kubectl apply -f api-gw-svc.yml
-        kubectl apply -f redis-svc.yml
+        kubectl apply -f k8s/api-gw-configmap.yml
+        kubectl apply -f k8s/redis-secret.yml
+        kubectl apply -f k8s/redis-statefulset.yml
+        kubectl apply -f k8s/redis-hl-svc.yml
+        kubectl apply -f k8s/api-gw-deployment.yml
+        kubectl apply -f k8s/api-gw-svc.yml
+        kubectl apply -f k8s/redis-svc.yml
         kubectl rollout restart deployment/api-gw
